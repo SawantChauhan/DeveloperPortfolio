@@ -1,0 +1,13 @@
+==========================================
+Name: Sawant Chauhan | Roll No: 2601010197 | Date: Wed Dec  2 15:30:16 UTC 2026
+==========================================
+CPU Model: 13th Gen Intel(R) Core(TM) i5-13420H
+CPU Cores: 12
+Memory: 616Mi used / 7.6Gi total
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU %MEM
+     91 systemd-udevd    0.3  0.1
+   1621 (udev-worker)    0.2  0.0
+   1708 polkitd          0.2  0.1
+==========================================
+Report generated successfully.
